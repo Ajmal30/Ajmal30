@@ -1,145 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg"
-     width="1200" height="230" viewBox="0 0 1200 230"
-     role="img" aria-labelledby="title description">
-  <title id="title">Useful beats impressive</title>
-  <desc id="description">
-    A dark navy footer with colorful model-engineering nodes and an animated feedback signal.
-  </desc>
-
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="72" viewBox="0 0 1200 72" role="img" aria-label="Footer">
   <defs>
-    <linearGradient id="footerBackground" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#101A31"/>
-      <stop offset="1" stop-color="#23395B"/>
+    <linearGradient id="fbg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0B0F17"/>
+      <stop offset="100%" stop-color="#111827"/>
     </linearGradient>
-
-    <linearGradient id="footerCoral" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#FF8A75"/>
-      <stop offset="1" stop-color="#F45B69"/>
+    <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#FB7185"/>
     </linearGradient>
-
-    <linearGradient id="footerMint" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#73E2C3"/>
-      <stop offset="1" stop-color="#27B99A"/>
-    </linearGradient>
-
-    <pattern id="footerDots" width="30" height="30" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.5" fill="#FFF9ED" opacity="0.055"/>
-    </pattern>
-
     <style>
-      .statement {
-        font-family: "Trebuchet MS", "Avenir Next", "Segoe UI", sans-serif;
-        font-size: 43px;
-        font-weight: 800;
-        letter-spacing: -1.2px;
-        fill: #FFF9ED;
-      }
-      .note {
-        font-family: "Trebuchet MS", "Segoe UI", sans-serif;
-        font-size: 18px;
-        fill: #C8D3E5;
-      }
-      .node-label {
-        font-family: "Trebuchet MS", "Segoe UI", sans-serif;
-        font-size: 12px;
-        font-weight: 800;
-        letter-spacing: 1px;
-        text-anchor: middle;
-      }
-      .micro {
+      .ft {
         font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
-        font-size: 11px;
-        font-weight: 700;
-        letter-spacing: 2px;
-        fill: #73E2C3;
+        font-size: 13px;
+        fill: #94A3B8;
       }
       @media (prefers-reduced-motion: reduce) {
-        .motion-only { display: none; }
+        .anim { display: none; }
       }
     </style>
   </defs>
 
-  <rect x="8" y="8" width="1184" height="214" rx="32"
-        fill="url(#footerBackground)" stroke="#344866" stroke-width="2"/>
-  <rect x="8" y="8" width="1184" height="214" rx="32" fill="url(#footerDots)"/>
-
-  <!-- Restrained color at the edges -->
-  <circle cx="1145" cy="205" r="115" fill="#73E2C3" opacity="0.07"/>
-  <circle cx="690" cy="-15" r="100" fill="#B8A9FF" opacity="0.08"/>
-  <path d="M8 190 C130 155 210 225 345 222 H40 Q8 222 8 198Z"
-        fill="#FFD166" opacity="0.08"/>
-
-  <!-- Closing statement -->
-  <text x="62" y="59" class="micro">A NOTE WORTH BUILDING BY</text>
-  <text x="62" y="116" class="statement">Useful beats impressive.</text>
-
-  <path d="M64 139 C220 128 335 149 490 135"
-        fill="none" stroke="#F45B69" stroke-width="5"
-        stroke-linecap="round"/>
-
-  <path class="motion-only"
-        d="M64 139 C220 128 335 149 490 135"
-        fill="none" stroke="#FFD166" stroke-width="5"
-        stroke-linecap="round" stroke-dasharray="65 480">
-    <animate attributeName="stroke-dashoffset"
-             values="545;0" dur="5s" repeatCount="indefinite"/>
+  <rect x="4" y="4" width="1192" height="64" rx="14" fill="url(#fbg)" stroke="#1E293B" stroke-width="1.5"/>
+  <path d="M 32 36 H 1168" stroke="#1E293B" stroke-width="2"/>
+  <path class="anim" d="M 32 36 H 1168" stroke="url(#lineGrad)" stroke-width="2" stroke-dasharray="140 1050" stroke-linecap="round">
+    <animate attributeName="stroke-dashoffset" values="1190;0" dur="4s" repeatCount="indefinite"/>
   </path>
-
-  <text x="62" y="181" class="note">
-    Good models. Thoughtful systems. Real users.
-  </text>
-
-  <!-- Feedback path -->
-  <path d="M770 145 C820 58 893 60 945 105
-           C1000 151 1045 152 1100 95"
-        fill="none" stroke="#7890AF" stroke-width="3"
-        stroke-linecap="round" stroke-dasharray="5 11"/>
-
-  <path class="motion-only"
-        d="M770 145 C820 58 893 60 945 105
-           C1000 151 1045 152 1100 95"
-        fill="none" stroke="#FFF9ED" stroke-width="3"
-        stroke-linecap="round" stroke-dasharray="5 11">
-    <animate attributeName="stroke-dashoffset"
-             values="0;-64" dur="3s" repeatCount="indefinite"/>
-  </path>
-
-  <!-- Static nodes keep the composition professional -->
-  <circle cx="770" cy="145" r="48" fill="url(#footerCoral)"/>
-  <circle cx="770" cy="145" r="57" fill="none"
-          stroke="#FF8A75" stroke-width="2" stroke-dasharray="4 9"/>
-  <text x="770" y="150" class="node-label" fill="white">TUNE</text>
-
-  <circle cx="945" cy="105" r="48" fill="url(#footerMint)"/>
-  <circle cx="945" cy="105" r="57" fill="none"
-          stroke="#73E2C3" stroke-width="2" stroke-dasharray="4 9"/>
-  <text x="945" y="110" class="node-label" fill="#13213C">SERVE</text>
-
-  <circle cx="1100" cy="95" r="48" fill="#FFD166"/>
-  <circle cx="1100" cy="95" r="57" fill="none"
-          stroke="#FFD166" stroke-width="2" stroke-dasharray="4 9"/>
-  <text x="1100" y="100" class="node-label" fill="#13213C">LEARN</text>
-
-  <!-- Moving feedback signal -->
-  <g class="motion-only">
-    <circle r="8" fill="#FFF9ED" stroke="#13213C" stroke-width="3">
-      <animateMotion
-        path="M770 145 C820 58 893 60 945 105 C1000 151 1045 152 1100 95"
-        dur="4.5s" repeatCount="indefinite"/>
-    </circle>
-  </g>
-
-  <!-- Small geometric accents -->
-  <g class="motion-only" stroke-linecap="round">
-    <path d="M685 58 v18 M676 67 h18" stroke="#B8A9FF" stroke-width="5">
-      <animate attributeName="opacity"
-               values="0.35;1;0.35" dur="3.2s"
-               repeatCount="indefinite"/>
-    </path>
-    <circle cx="1150" cy="48" r="7" fill="#FF8A75">
-      <animate attributeName="r"
-               values="5;9;5" dur="3.6s"
-               repeatCount="indefinite"/>
-    </circle>
-  </g>
+  <rect x="410" y="16" width="380" height="40" rx="8" fill="#0B0F17"/>
+  <text x="600" y="41" text-anchor="middle" class="ft">Measure first. Optimize the real bottleneck. Ship.</text>
 </svg>
