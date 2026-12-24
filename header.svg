@@ -1,206 +1,132 @@
-<svg xmlns="http://www.w3.org/2000/svg"
-     width="1200" height="360" viewBox="0 0 1200 360"
-     role="img" aria-labelledby="title description">
-  <title id="title">Ajmal Nayeem — Applied AI and Forward Deployed Engineering</title>
-  <desc id="description">
-    A colorful animated banner showing an iterative path from fine-tuning to serving and evaluation.
-  </desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Ajmal Nayeem — Applied AI &amp; Forward Deployed Engineer</title>
+  <desc id="desc">Animated dark-mode header illustrating token flow from fine-tuning to inference and evaluation.</desc>
 
   <defs>
-    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#FFF9ED"/>
-      <stop offset="1" stop-color="#F3F7FF"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B0F17"/>
+      <stop offset="55%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#161B2E"/>
     </linearGradient>
 
-    <linearGradient id="coral" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#FF8A75"/>
-      <stop offset="1" stop-color="#F45B69"/>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#FB7185"/>
     </linearGradient>
 
-    <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#73E2C3"/>
-      <stop offset="1" stop-color="#27B99A"/>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0.0"/>
     </linearGradient>
 
-    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.5" fill="#23395B" opacity="0.07"/>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94A3B8" stroke-width="0.6" opacity="0.08"/>
     </pattern>
 
     <style>
-      .name {
-        font-family: "Trebuchet MS", "Avenir Next", "Segoe UI", sans-serif;
-        font-size: 68px;
-        font-weight: 800;
-        letter-spacing: -2.5px;
-        fill: #13213C;
-      }
-      .tagline {
-        font-family: "Trebuchet MS", "Segoe UI", sans-serif;
-        font-size: 25px;
-        fill: #42506A;
-      }
-      .label {
+      .eyebrow {
         font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
         font-size: 13px;
-        font-weight: 700;
-        letter-spacing: 2px;
+        font-weight: 600;
+        letter-spacing: 2.2px;
+        fill: #38BDF8;
       }
-      .node-label {
-        font-family: "Trebuchet MS", "Segoe UI", sans-serif;
-        font-size: 15px;
+      .name {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        font-size: 62px;
         font-weight: 800;
-        letter-spacing: 1px;
-        text-anchor: middle;
+        letter-spacing: -2px;
+        fill: #F8FAFC;
       }
-      .small {
-        font-family: "Trebuchet MS", "Segoe UI", sans-serif;
-        font-size: 18px;
-        fill: #334155;
+      .sub {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        font-size: 22px;
+        font-weight: 400;
+        fill: #94A3B8;
+      }
+      .mono {
+        font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+        font-size: 13px;
+        fill: #CBD5E1;
+      }
+      .pill {
+        font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+        font-size: 12px;
+        font-weight: 600;
+        fill: #E2E8F0;
       }
       @media (prefers-reduced-motion: reduce) {
-        .motion { display: none; }
-        .still-dot { display: inline; }
+        .anim { display: none; }
       }
-      .still-dot { display: none; }
     </style>
   </defs>
 
-  <!-- Warm paper background -->
-  <rect x="8" y="8" width="1184" height="344" rx="32"
-        fill="url(#paper)" stroke="#DDE3EC" stroke-width="2"/>
-  <rect x="8" y="8" width="1184" height="344" rx="32" fill="url(#dots)"/>
+  <!-- Base card -->
+  <rect x="4" y="4" width="1192" height="292" rx="20" fill="url(#bg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="4" y="4" width="1192" height="292" rx="20" fill="url(#grid)"/>
+  <circle cx="1020" cy="80" r="240" fill="url(#glow)"/>
 
-  <!-- Playful background color fields -->
-  <path d="M8 265 C100 220 130 320 260 352 H40 Q8 352 8 320Z"
-        fill="#FFD166" opacity="0.24"/>
-  <path d="M980 8 C1080 42 1140 10 1192 78 V8Z"
-        fill="#B8A9FF" opacity="0.38"/>
-  <circle cx="1140" cy="320" r="105" fill="#73E2C3" opacity="0.15"/>
+  <!-- Top status bar -->
+  <circle cx="56" cy="48" r="5" fill="#34D399"/>
+  <circle class="anim" cx="56" cy="48" r="5" fill="#34D399">
+    <animate attributeName="r" values="5;11;5" dur="2.6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.7;0;0.7" dur="2.6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="72" y="53" class="eyebrow">APPLIED AI ENGINEER · FORWARD DEPLOYED ENGINEER</text>
 
-  <!-- Role label -->
-  <rect x="62" y="44" width="330" height="36" rx="18" fill="#13213C"/>
-  <text x="227" y="68" text-anchor="middle" class="label" fill="#FFF9ED">
-    APPLIED AI / FDE
-  </text>
+  <!-- Name & crisp pitch -->
+  <text x="52" y="134" class="name">Ajmal Nayeem</text>
+  <rect x="54" y="152" width="180" height="4" rx="2" fill="url(#accentGrad)"/>
 
-  <!-- Main identity -->
-  <text x="62" y="151" class="name">Ajmal Nayeem</text>
+  <text x="52" y="196" class="sub">Fine-tuning open-weight models, optimizing inference, and shipping AI systems.</text>
 
-  <path d="M65 171 C225 157 385 182 575 164"
-        fill="none" stroke="#F45B69" stroke-width="6"
-        stroke-linecap="round"/>
-  <path class="motion"
-        d="M65 171 C225 157 385 182 575 164"
-        fill="none" stroke="#FFD166" stroke-width="6"
-        stroke-linecap="round" stroke-dasharray="80 600">
-    <animate attributeName="stroke-dashoffset"
-             values="680;0" dur="4s" repeatCount="indefinite"/>
-  </path>
+  <!-- Stack pills -->
+  <g transform="translate(52, 228)">
+    <rect x="0" y="0" width="94" height="30" rx="6" fill="#1E293B" stroke="#334155"/>
+    <text x="47" y="19" text-anchor="middle" class="pill">PyTorch</text>
 
-  <text x="62" y="213" class="tagline">
-    Fine-tuning. Inference. Evaluation. Real products.
-  </text>
+    <rect x="104" y="0" width="76" height="30" rx="6" fill="#1E293B" stroke="#334155"/>
+    <text x="142" y="19" text-anchor="middle" class="pill">vLLM</text>
 
-  <text x="62" y="273" class="label" fill="#F45B69">
-    CURRENTLY LOOKING FOR
-  </text>
-  <text x="62" y="305" class="small">
-    Early-stage startups · founding roles · Applied AI / FDE
-  </text>
+    <rect x="190" y="0" width="116" height="30" rx="6" fill="#1E293B" stroke="#334155"/>
+    <text x="248" y="19" text-anchor="middle" class="pill">LoRA / PEFT</text>
 
-  <!-- Iterative model pipeline -->
-  <path d="M822 219 C860 123 909 105 961 119
-           C1022 135 1042 190 1090 220"
-        fill="none" stroke="#93A4BC" stroke-width="4"
-        stroke-linecap="round" stroke-dasharray="7 12"/>
-  <path class="motion"
-        d="M822 219 C860 123 909 105 961 119
-           C1022 135 1042 190 1090 220"
-        fill="none" stroke="#23395B" stroke-width="4"
-        stroke-linecap="round" stroke-dasharray="7 12">
-    <animate attributeName="stroke-dashoffset"
-             values="0;-76" dur="2.4s" repeatCount="indefinite"/>
-  </path>
+    <rect x="316" y="0" width="102" height="30" rx="6" fill="#1E293B" stroke="#334155"/>
+    <text x="367" y="19" text-anchor="middle" class="pill">FastAPI</text>
 
-  <!-- Fine-tuning node -->
-  <g class="motion">
-    <animateTransform attributeName="transform" type="translate"
-                      values="0 0;0 -8;0 0" dur="4.8s"
-                      repeatCount="indefinite"/>
-    <circle cx="822" cy="219" r="66" fill="url(#coral)"/>
-    <circle cx="822" cy="219" r="76" fill="none"
-            stroke="#F45B69" stroke-width="2" stroke-dasharray="5 10"/>
-    <text x="822" y="214" class="node-label" fill="white">FINE</text>
-    <text x="822" y="235" class="node-label" fill="white">TUNE</text>
+    <rect x="428" y="0" width="72" height="30" rx="6" fill="#1E293B" stroke="#334155"/>
+    <text x="464" y="19" text-anchor="middle" class="pill">Rust</text>
   </g>
 
-  <!-- Static fallback -->
-  <g class="still-dot">
-    <circle cx="822" cy="219" r="66" fill="url(#coral)"/>
-    <text x="822" y="214" class="node-label" fill="white">FINE</text>
-    <text x="822" y="235" class="node-label" fill="white">TUNE</text>
-  </g>
+  <!-- Right-side animated inference graph -->
+  <g transform="translate(825, 62)">
+    <rect x="0" y="0" width="320" height="196" rx="14" fill="#0F172A" stroke="#1E293B" stroke-width="1.5"/>
+    <text x="18" y="28" class="mono" fill="#64748B">pipeline.loop()</text>
 
-  <!-- Serving node -->
-  <g class="motion">
-    <animateTransform attributeName="transform" type="translate"
-                      values="0 -5;0 5;0 -5" dur="5.6s"
-                      repeatCount="indefinite"/>
-    <circle cx="961" cy="119" r="65" fill="url(#mint)"/>
-    <circle cx="961" cy="119" r="75" fill="none"
-            stroke="#27B99A" stroke-width="2" stroke-dasharray="4 11"/>
-    <text x="961" y="126" class="node-label" fill="#13213C">SERVE</text>
-  </g>
+    <!-- Connecting paths -->
+    <path d="M 52 84 C 105 42, 165 42, 218 84" fill="none" stroke="#334155" stroke-width="2"/>
+    <path d="M 218 84 C 255 112, 255 138, 160 152 C 70 162, 52 128, 52 84" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="4 6"/>
 
-  <!-- Evaluation node -->
-  <g class="motion">
-    <animateTransform attributeName="transform" type="translate"
-                      values="0 6;0 -5;0 6" dur="5.1s"
-                      repeatCount="indefinite"/>
-    <circle cx="1090" cy="220" r="66" fill="#FFD166"/>
-    <circle cx="1090" cy="220" r="76" fill="none"
-            stroke="#E3A82B" stroke-width="2" stroke-dasharray="6 9"/>
-    <text x="1090" y="227" class="node-label" fill="#13213C">EVALUATE</text>
-  </g>
-
-  <!-- Traveling feedback signal -->
-  <g class="motion">
-    <circle r="10" fill="#23395B" stroke="#FFF9ED" stroke-width="4">
-      <animateMotion
-        path="M822 219 C860 123 909 105 961 119 C1022 135 1042 190 1090 220"
-        dur="4s" repeatCount="indefinite"/>
+    <!-- Animated pulse -->
+    <circle class="anim" r="4.5" fill="#38BDF8">
+      <animateMotion path="M 52 84 C 105 42, 165 42, 218 84 C 255 112, 255 138, 160 152 C 70 162, 52 128, 52 84" dur="3.6s" repeatCount="indefinite"/>
     </circle>
-  </g>
-
-  <!-- Geometric confetti -->
-  <g class="motion" stroke-linecap="round">
-    <path d="M744 75 v24 M732 87 h24"
-          stroke="#B8A9FF" stroke-width="7">
-      <animate attributeName="opacity"
-               values="0.35;1;0.35" dur="2.7s"
-               repeatCount="indefinite"/>
-    </path>
-    <path d="M1147 94 v22 M1136 105 h22"
-          stroke="#F45B69" stroke-width="6">
-      <animate attributeName="opacity"
-               values="1;0.3;1" dur="3.1s"
-               repeatCount="indefinite"/>
-    </path>
-    <path d="M756 305 l18 -18 M756 287 l18 18"
-          stroke="#27B99A" stroke-width="6">
-      <animate attributeName="opacity"
-               values="0.4;1;0.4" dur="3.4s"
-               repeatCount="indefinite"/>
-    </path>
-    <circle cx="1038" cy="42" r="9" fill="#FFD166">
-      <animate attributeName="r"
-               values="7;12;7" dur="2.9s"
-               repeatCount="indefinite"/>
+    <circle class="anim" r="4" fill="#FB7185">
+      <animateMotion path="M 52 84 C 105 42, 165 42, 218 84 C 255 112, 255 138, 160 152 C 70 162, 52 128, 52 84" dur="3.6s" begin="1.8s" repeatCount="indefinite"/>
     </circle>
-  </g>
 
-  <!-- Small hand-drawn-style accent -->
-  <path d="M625 96 q18 -18 36 0 q18 18 36 0"
-        fill="none" stroke="#2A9D8F" stroke-width="5"
-        stroke-linecap="round"/>
+    <!-- Nodes -->
+    <circle cx="52" cy="84" r="24" fill="#1E293B" stroke="#38BDF8" stroke-width="2"/>
+    <text x="52" y="88" text-anchor="middle" class="pill">TUNE</text>
+
+    <circle cx="135" cy="54" r="24" fill="#1E293B" stroke="#818CF8" stroke-width="2"/>
+    <text x="135" y="58" text-anchor="middle" class="pill">SERVE</text>
+
+    <circle cx="218" cy="84" r="24" fill="#1E293B" stroke="#FB7185" stroke-width="2"/>
+    <text x="218" y="88" text-anchor="middle" class="pill">EVAL</text>
+
+    <rect x="92" y="138" width="136" height="28" rx="6" fill="#1E293B" stroke="#34D399" stroke-width="1.5"/>
+    <text x="160" y="156" text-anchor="middle" class="pill" fill="#34D399">SHIP → LEARN</text>
+  </g>
 </svg>
